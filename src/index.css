@@ -1,3 +1,18 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: #0b1220;
+  }
+  body {
+    background: var(--bg);
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-slate-800/60 border border-slate-700 rounded-2xl p-6 backdrop-blur;
+  }
+}
